@@ -28,11 +28,12 @@ Los siguientes comandos.
 ## COMANDOS UTILIZADOS DEL SISTEMA
 
 Para levantar el couchdb del sistema utilizamos el 
-* sudo service couchdb start
+```sudo service couchdb start```
 
 
 Para ver el estado del servicio couch, utilizamos el comando:
-* sudo service couchdb status
+
+```sudo service couchdb status```
 
 Para parar el servicio couch, utilizamos el comando:
 * sudo service couchdb stop
@@ -40,4 +41,12 @@ Para parar el servicio couch, utilizamos el comando:
 
 ## UTILIZANDO DOCKER
 
-Al utilizar docker 
+Al utilizar docker utilizamos los siguientes codigos
+
+Activarlo
+
+```docker-compose start```
+
+Pararlo
+
+```docker-compose stop```
